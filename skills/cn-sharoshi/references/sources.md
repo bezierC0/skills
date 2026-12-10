@@ -1,6 +1,6 @@
 # 法令原文・公开判例的引用规则
 
-> 中文士业 skill（cn-shihoshoshi / cn-sharoshi / cn-gyoseishoshi）共用，对应日文版（jp-shihoshoshi / jp-sharoshi / jp-gyoseishoshi）的 `sources.md`。**回答的依据用"日本法令原文"和"实际公开的判例・官方事例"表示**，不凭记忆写条文的文字或判决内容。
+> 中文法律类 skill（cn-shihoshoshi / cn-sharoshi / cn-gyoseishoshi / cn-fudosan）共用，对应日文版（jp-shihoshoshi / jp-sharoshi / jp-gyoseishoshi / jp-fudosan）的 `sources.md`。**回答的依据用"日本法令原文"和"实际公开的判例・官方事例"表示**，不凭记忆写条文的文字或判决内容。
 
 ## 目录
 1. 基本规则

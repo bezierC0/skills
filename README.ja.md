@@ -15,6 +15,7 @@
 | [jp-shihoshoshi](skills/jp-shihoshoshi) | 司法書士の業務分野：不動産・相続登記（相続登記の義務化）、遺言、相続放棄、商業登記、成年後見、供託、簡易裁判所の手続。法令原文と公開裁判例を根拠に回答。 |
 | [jp-sharoshi](skills/jp-sharoshi) | 社労士の業務分野：労働時間・残業代、有給休暇、解雇、同一労働同一賃金、ハラスメント、就業規則、労災、雇用保険、健康保険・年金。法令原文と最高裁判例を根拠に回答。 |
 | [jp-gyoseishoshi](skills/jp-gyoseishoshi) | 行政書士の業務分野：在留資格（ビザ）、永住、帰化、許認可、定款、内容証明。法令原文・入管庁のガイドライン・公開事例を根拠に回答。 |
+| [jp-fudosan](skills/jp-fudosan) | 不動産（賃貸・売買）を仲介任せにしないための自己チェック：初期費用の分解と交渉、賃貸の特約、敷金・原状回復、住宅ローンの予算、価格の妥当性、重説・売買契約、仲介手数料。法令原文・判例・国交省ガイドラインを根拠に回答。 |
 | [jp-tenshoku](skills/jp-tenshoku) | 日本での転職支援。キャリアの棚卸し、履歴書・職務経歴書の添削、求人票の評価、スカウト返信、面接対策、年収交渉、退職交渉、退職後の手続き（健康保険・年金・住民税・雇用保険）。 |
 | [jp-tenshoku-it](skills/jp-tenshoku-it) | 業界別：IT・Web。SIer／自社開発／SES の見分け方、スキルシート・技術スタックの書き方、コーディングテスト・技術面接、未経験からの IT 転職。 |
 | [jp-tenshoku-manufacturing](skills/jp-tenshoku-manufacturing) | 業界別：製造業（メーカー）。設計・生産技術・品質保証・生産管理などの職種、交替勤務と勤務地、資格。 |
@@ -30,6 +31,7 @@
 | [cn-gyoseishoshi](skills/cn-gyoseishoshi) | jp-gyoseishoshi の中国語版（在日中国人向け）。就労ビザ、永住、帰化と中国国籍、中国の公証書・アポスティーユ、会社設立・許認可。 |
 | [cn-shihoshoshi](skills/cn-shihoshoshi) | jp-shihoshoshi の中国語版（在日中国人向け）。外国人の不動産取得と登記、国際相続（準拠法・戸籍がない場合の相続人の証明）、会社設立、少額訴訟。 |
 | [cn-sharoshi](skills/cn-sharoshi) | jp-sharoshi の中国語版（在日中国人・中国人経営者向け）。残業代、解雇と在留資格、社会保険、脱退一時金、日中社会保障協定。 |
+| [cn-fudosan](skills/cn-fudosan) | jp-fudosan の中国語版（在日中国人向け）。外国人の部屋探し、永住権なしでの購入とローン、投資用マンションの勧誘、帰国後の海外からの売却。 |
 
 ## ディレクトリ構成
 
@@ -46,9 +48,11 @@ skills/
     ├── jp-shihoshoshi/
     ├── jp-sharoshi/
     ├── jp-gyoseishoshi/
+    ├── jp-fudosan/
     ├── cn-gyoseishoshi/
     ├── cn-shihoshoshi/
     ├── cn-sharoshi/
+    ├── cn-fudosan/
     ├── jp-tenshoku/                 # 汎用（業界共通）
     │   ├── SKILL.md
     │   └── references/

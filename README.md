@@ -15,6 +15,7 @@ Each skill is a self-contained folder with a `SKILL.md` (instructions + metadata
 | [jp-shihoshoshi](skills/jp-shihoshoshi) | Judicial scrivener (司法書士) areas: real-estate and inheritance registration (mandatory inheritance registration), wills, renunciation of inheritance, corporate registration, adult guardianship, deposits, summary court procedures. Answers cite statute text and public case law. |
 | [jp-sharoshi](skills/jp-sharoshi) | Labor and social security attorney (社労士) areas: working hours and overtime pay, paid leave, dismissal, equal pay, harassment, work rules, workers' comp, employment insurance, health insurance and pensions. Answers cite statute text and Supreme Court cases. |
 | [jp-gyoseishoshi](skills/jp-gyoseishoshi) | Administrative scrivener (行政書士) areas: residence status / visas, permanent residency, naturalization, business permits, company articles, demand letters. Answers cite statute text, Immigration Services Agency guidelines and public cases. |
+| [jp-fudosan](skills/jp-fudosan) | Real estate (renting, buying, selling) without relying blindly on agents: move-in cost breakdown and negotiation, lease clauses, deposit and restoration disputes, mortgage budget, price checks, disclosure documents and contracts, brokerage fees. Answers cite statute text, case law and MLIT guidelines. |
 | [jp-tenshoku](skills/jp-tenshoku) | Career-change (転職) assistant for the Japanese job market: career inventory, 履歴書 / 職務経歴書 review, job posting evaluation, scout replies, interview prep, salary negotiation, resignation and post-resignation procedures (insurance, pension, tax). |
 | [jp-tenshoku-it](skills/jp-tenshoku-it) | Industry add-on for IT / Web: SIer vs. in-house vs. SES, skill sheets and tech-stack résumés, coding tests and technical interviews, entering IT from another field. |
 | [jp-tenshoku-manufacturing](skills/jp-tenshoku-manufacturing) | Industry add-on for manufacturing: design, production engineering, quality and production control roles, shift work and plant locations, certifications. |
@@ -30,6 +31,7 @@ Chinese-language skills for Chinese people, including Chinese residents in Japan
 | [cn-gyoseishoshi](skills/cn-gyoseishoshi) | Chinese-language version of jp-gyoseishoshi for Chinese residents in Japan: work visas, permanent residency, naturalization and loss of Chinese nationality, Chinese notarial documents and apostille, starting a business. |
 | [cn-shihoshoshi](skills/cn-shihoshoshi) | Chinese-language version of jp-shihoshoshi for Chinese residents in Japan: buying property as a foreigner, cross-border inheritance (which country's law applies, proving heirs without a koseki), setting up a company, small claims. |
 | [cn-sharoshi](skills/cn-sharoshi) | Chinese-language version of jp-sharoshi for Chinese residents and Chinese-run employers in Japan: overtime pay, dismissal and its effect on visas, social insurance, pension lump-sum withdrawal, Japan–China social security agreement. |
+| [cn-fudosan](skills/cn-fudosan) | Chinese-language version of jp-fudosan for Chinese residents in Japan: renting as a foreigner, buying without permanent residency, investment-condo sales traps, selling Japanese property from abroad. |
 
 ## Repository layout
 
@@ -46,9 +48,11 @@ skills/
     ├── jp-shihoshoshi/
     ├── jp-sharoshi/
     ├── jp-gyoseishoshi/
+    ├── jp-fudosan/
     ├── cn-gyoseishoshi/
     ├── cn-shihoshoshi/
     ├── cn-sharoshi/
+    ├── cn-fudosan/
     ├── jp-tenshoku/                 # general
     │   ├── SKILL.md
     │   └── references/
