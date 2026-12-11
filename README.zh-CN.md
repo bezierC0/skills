@@ -17,6 +17,7 @@
 | [jp-gyoseishoshi](skills/jp-gyoseishoshi) | 行政书士业务：在留资格（签证）、永住、归化、营业许可、公司章程、内容证明。回答时引用法律原文、入管厅指南与公开案例。 |
 | [jp-fudosan](skills/jp-fudosan) | 不动产（租房・买房・卖房）：不完全依赖中介，自己核对初期费用与交涉、租房特约、押金与原状恢复纠纷、房贷预算、价格判断、重要事项说明与合同、中介费。回答引用法律原文、判例和国交省指南。 |
 | [jp-zeimu](skills/jp-zeimu) | 个人税务（所得税・住民税）自己申报：是否需要确定申告、年末调整、医疗费控除・故乡纳税・房贷减税・扶养控除、副业、个人事业和青色申告、インボイス和消费税、股票・NISA・虚拟货币、e-Tax 操作、错误的更正。回答引用法律原文、国税厅资料和公表裁决。 |
+| [jp-hoken](skills/jp-hoken) | 保险（寿险・医疗・癌症・储蓄型/外币・火灾・地震・车险）：不完全依赖营业员，先看公的保障再算需要额，整理保单、检查提案书、告知义务、冷静期、退保、理赔与拒赔。回答引用法律原文、判例和金融厅・行业 ADR 资料。 |
 | [jp-tenshoku](skills/jp-tenshoku) | 日本转职（転職）助手：职业经历盘点、履历书 / 职务经历书修改、招聘信息评估、スカウト回复、面试准备、年薪谈判、离职交涉及离职后手续（健康保险・年金・住民税・雇用保险）。 |
 | [jp-tenshoku-it](skills/jp-tenshoku-it) | 行业补充：IT・Web。SIer／自社开发／SES 的区别、技能表和技术栈简历、编程测试与技术面试、从其他行业转入 IT。 |
 | [jp-tenshoku-manufacturing](skills/jp-tenshoku-manufacturing) | 行业补充：制造业（メーカー）。设计、生产技术、品质、生产管理等岗位，倒班与工厂地点，相关资格。 |
@@ -34,6 +35,7 @@
 | [cn-sharoshi](skills/cn-sharoshi) | jp-sharoshi 的中文版，面向在日中国人和中国人雇主：加班费、解雇与签证、社保、年金脱退一时金、中日社会保障协定。 |
 | [cn-fudosan](skills/cn-fudosan) | jp-fudosan 的中文版，面向在日中国人：外国人租房、没有永住时买房和房贷、投资公寓推销陷阱、回国后在海外卖日本的房子。 |
 | [cn-zeimu](skills/cn-zeimu) | jp-zeimu 的中文版，面向在日中国人：扶养在中国的亲属、非永住者对中国收入和资产的课税、日中租税协定、回国时的手续、签证更新和永住申请需要的纳税记录。 |
+| [cn-hoken](skills/cn-hoken) | jp-hoken 的中文版，面向在日中国人：外国人投保、回国后保单怎么办、香港保险的推销、在中国的病史告知。 |
 
 ## 目录结构
 
@@ -52,11 +54,13 @@ skills/
     ├── jp-gyoseishoshi/
     ├── jp-fudosan/
     ├── jp-zeimu/
+    ├── jp-hoken/
     ├── cn-gyoseishoshi/
     ├── cn-shihoshoshi/
     ├── cn-sharoshi/
     ├── cn-fudosan/
     ├── cn-zeimu/
+    ├── cn-hoken/
     ├── jp-tenshoku/                 # 通用（不分行业）
     │   ├── SKILL.md
     │   └── references/

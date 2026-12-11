@@ -1,6 +1,6 @@
 # 法令原文・公开判例的引用规则
 
-> 中文法律类 skill（cn-shihoshoshi / cn-sharoshi / cn-gyoseishoshi / cn-fudosan / cn-zeimu）共用，对应日文版（jp-shihoshoshi / jp-sharoshi / jp-gyoseishoshi / jp-fudosan / jp-zeimu）的 `sources.md`。**回答的依据用"日本法令原文"和"实际公开的判例・官方事例"表示**，不凭记忆写条文的文字或判决内容。
+> 中文法律类 skill（cn-shihoshoshi / cn-sharoshi / cn-gyoseishoshi / cn-fudosan / cn-zeimu / cn-hoken）共用，对应日文版（jp-shihoshoshi / jp-sharoshi / jp-gyoseishoshi / jp-fudosan / jp-zeimu / jp-hoken）的 `sources.md`。**回答的依据用"日本法令原文"和"实际公开的判例・官方事例"表示**，不凭记忆写条文的文字或判决内容。
 
 ## 目录
 1. 基本规则
@@ -86,6 +86,7 @@
 | 归化 | 法务省「帰化許可申請」「国籍Q&A」、各地法务局 |
 | 营业许可 | 各都道府县・保健所・警察署的申请手册（手引き）、观光厅「民泊制度ポータルサイト」 |
 | 税务 | 国税厅（タックスアンサー、法令解释通达、质疑应答事例、确定申告的手引き、外语版资料）、国税不服审判所（公表裁决事例）、总务省・各自治体（住民税） |
+| 保险 | 金融厅（监督指针、金融服务利用者咨询室的事例）、生命保险协会（生命保险咨询所・裁定审查会的裁定概要）、日本损害保险协会（そんぽ ADR センター的事例）、各保险公司的约款 |
 | 中国文件 | 中国外交部・中国驻日使领馆（领事认证・海牙认证・护照・国籍）、中国国内公证处 |
 
 引用官方事例时也要写资料名、发布机关、发布年份（或获取日期）。

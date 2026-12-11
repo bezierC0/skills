@@ -17,6 +17,7 @@ Each skill is a self-contained folder with a `SKILL.md` (instructions + metadata
 | [jp-gyoseishoshi](skills/jp-gyoseishoshi) | Administrative scrivener (行政書士) areas: residence status / visas, permanent residency, naturalization, business permits, company articles, demand letters. Answers cite statute text, Immigration Services Agency guidelines and public cases. |
 | [jp-fudosan](skills/jp-fudosan) | Real estate (renting, buying, selling) without relying blindly on agents: move-in cost breakdown and negotiation, lease clauses, deposit and restoration disputes, mortgage budget, price checks, disclosure documents and contracts, brokerage fees. Answers cite statute text, case law and MLIT guidelines. |
 | [jp-zeimu](skills/jp-zeimu) | Personal income tax and resident tax self-filing: whether you must file, year-end adjustment, deductions (medical, furusato nozei, mortgage, dependents), side jobs, sole proprietorship and blue return, invoice/consumption tax, stocks/NISA/crypto, e-Tax steps, amendments. Answers cite statute text, NTA materials and published rulings. |
+| [jp-hoken](skills/jp-hoken) | Insurance (life, medical, cancer, savings/foreign-currency, fire, earthquake, auto) without relying blindly on agents: public coverage first, required coverage calculation, policy review, checking agent proposals, disclosure duty, cooling-off, surrender, claims and denied claims. Answers cite statute text, case law and FSA/industry ADR materials. |
 | [jp-tenshoku](skills/jp-tenshoku) | Career-change (転職) assistant for the Japanese job market: career inventory, 履歴書 / 職務経歴書 review, job posting evaluation, scout replies, interview prep, salary negotiation, resignation and post-resignation procedures (insurance, pension, tax). |
 | [jp-tenshoku-it](skills/jp-tenshoku-it) | Industry add-on for IT / Web: SIer vs. in-house vs. SES, skill sheets and tech-stack résumés, coding tests and technical interviews, entering IT from another field. |
 | [jp-tenshoku-manufacturing](skills/jp-tenshoku-manufacturing) | Industry add-on for manufacturing: design, production engineering, quality and production control roles, shift work and plant locations, certifications. |
@@ -34,6 +35,7 @@ Chinese-language skills for Chinese people, including Chinese residents in Japan
 | [cn-sharoshi](skills/cn-sharoshi) | Chinese-language version of jp-sharoshi for Chinese residents and Chinese-run employers in Japan: overtime pay, dismissal and its effect on visas, social insurance, pension lump-sum withdrawal, Japan–China social security agreement. |
 | [cn-fudosan](skills/cn-fudosan) | Chinese-language version of jp-fudosan for Chinese residents in Japan: renting as a foreigner, buying without permanent residency, investment-condo sales traps, selling Japanese property from abroad. |
 | [cn-zeimu](skills/cn-zeimu) | Chinese-language version of jp-zeimu for Chinese residents in Japan: claiming dependents living in China, non-permanent resident taxation of China income and assets, Japan–China tax treaty, leaving Japan, tax records for visa renewal and permanent residency. |
+| [cn-hoken](skills/cn-hoken) | Chinese-language version of jp-hoken for Chinese residents in Japan: buying insurance as a foreigner, keeping policies after returning to China, Hong Kong insurance solicitation, disclosure of medical history from China. |
 
 ## Repository layout
 
@@ -52,11 +54,13 @@ skills/
     ├── jp-gyoseishoshi/
     ├── jp-fudosan/
     ├── jp-zeimu/
+    ├── jp-hoken/
     ├── cn-gyoseishoshi/
     ├── cn-shihoshoshi/
     ├── cn-sharoshi/
     ├── cn-fudosan/
     ├── cn-zeimu/
+    ├── cn-hoken/
     ├── jp-tenshoku/                 # general
     │   ├── SKILL.md
     │   └── references/
